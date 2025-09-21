@@ -1,13 +1,13 @@
 
 public class vehicle {
 
-    public static String registrationFee;
+    public static double registrationFee = 500;
+    public final int registrationNumber;
+
     String ownerName;
     String vehicleType;
-    int registrationNumber;
 
-    vehicle(String registrationFee, String ownerName, String vehicleType, int registrationNumber) {
-        this.registrationFee = registrationFee;
+    vehicle(String ownerName, String vehicleType, int registrationNumber) {
         this.ownerName = ownerName;
         this.vehicleType = vehicleType;
         this.registrationNumber = registrationNumber;
@@ -26,14 +26,11 @@ public class vehicle {
         }
     }
 
-    public class main {
-
-        public static void main(String[] args) {
-            vehicle v1 = new vehicle("2000", "ishika", "car", 101);
-            vehicle v2 = new vehicle("3000", "ishu", "bike", 102);
-            v1.displayDetails();
-            v2.displayDetails();
-            vehicle.displayRegistrationFee();
-        }
+    public static void main(String[] args) {
+        vehicle v1 = new vehicle("ishika", "car", 101);
+        vehicle v2 = new vehicle("ishu", "bike", 102);
+        v1.displayDetails();
+        v2.displayDetails();
+        vehicle.displayRegistrationFee();
     }
 }

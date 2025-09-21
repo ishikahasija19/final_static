@@ -13,12 +13,14 @@ public class Book {
     }
 
     void displayDetails() {
-        System.out.println("Title: " + title);
-        System.out.println("Author: " + author);
-        System.out.println("ISBN: " + isbn);
+        if (this instanceof Book) {
+            System.out.println("Title: " + title);
+            System.out.println("Author: " + author);
+            System.out.println("ISBN: " + isbn);
+        }
     }
 
-    void displayLibraryName() {
+    public static void displayLibraryName() {
         System.out.println("Library Name: " + libraryName);
 
     }
@@ -31,7 +33,7 @@ public class Book {
 
             b1.displayDetails();
             b2.displayDetails();
-            b1.displayLibraryName();
+            Book.displayLibraryName();
 
         }
     }

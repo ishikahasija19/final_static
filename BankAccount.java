@@ -18,9 +18,11 @@ public class BankAccount {
     }
 
     public void displayDetails() {
-        System.out.println("Bank Name: " + bankName);
-        System.out.println("Account Holder: " + accountHolderName);
-        System.out.println("Account Number: " + accountNumber);
+        if (this instanceof BankAccount) {
+            System.out.println("Bank Name: " + bankName);
+            System.out.println("Account Holder: " + accountHolderName);
+            System.out.println("Account Number: " + accountNumber);
+        }
     }
 
     public class main {
